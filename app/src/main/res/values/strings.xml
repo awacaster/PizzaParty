@@ -1,0 +1,6 @@
+<resources>
+    <string name="submit_order">Submit Order</string>
+    <string name="receipt_label">Receipt:</string>
+    <string name="extra_cheese">Extra Cheese</string>
+
+</resources>

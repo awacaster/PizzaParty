@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/pizza_image"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/pizza_image_desc" />
+
+        <TextView android:text="@string/choose_toppings" />
+
+        <CheckBox android:id="@+id/pepperoni" android:text="@string/pepperoni" />
+        <CheckBox android:id="@+id/chicken" android:text="@string/chicken" />
+        <CheckBox android:id="@+id/mushroom" android:text="@string/mushroom" />
+        <CheckBox android:id="@+id/greenPepper" android:text="@string/green_pepper" />
+        <CheckBox android:id="@+id/olive" android:text="@string/olive" />
+        <CheckBox android:id="@+id/extraCheese" android:text="@string/extra_cheese" />
+
+        <TextView android:text="@string/choose_size" />
+
+        <RadioGroup android:id="@+id/sizeGroup">
+            <RadioButton android:text="@string/small" />
+            <RadioButton android:text="@string/medium" />
+            <RadioButton android:text="@string/large" />
+        </RadioGroup>
+
+        <Button android:id="@+id/nextButton" android:text="@string/next" />
+        <Button android:id="@+id/helpButton" android:text="@string/help" />
+
+    </LinearLayout>
+</ScrollView>
